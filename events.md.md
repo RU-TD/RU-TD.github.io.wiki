@@ -1,0 +1,1 @@
+Kick-Off Meeting:<br/>Munich 5th and 6th of February 2018
