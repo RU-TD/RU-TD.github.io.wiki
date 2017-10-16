@@ -2,7 +2,7 @@
 	<span class="image right">
 		  <img src="images/eso1325a.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
 		  <small class="text-muted">Credit: ESO/L. Calçada</small>
-	 </span> Recent surveys have shown an overwhelming diversity of extrasolar planetary systems, prompting the question of how did they form, and whether some may end up looking like our own and being able to sustain
+	 </span> RECENT surveys have shown an overwhelming diversity of extrasolar planetary systems, prompting the question of how did they form, and whether some may end up looking like our own and being able to sustain
 	life. Hints to answer such fundamental questions may be hidden in the many trends that are slowly emerging from the data. An example are the deserts and peaks in the distribution of giant exoplanets, with clear implications for habitability
 	of systems, given the role played by giants on the delivery of volatiles to terrestrial planets (e.g., Quintana & Lissauer 2014). The environment in which planets form plays a major role in understanding both the variety of exoplanets
 	and the emerging trends. Planets are born out of the dust and gas left over whenever a new star forms: the protoplanetary disk. The initial conditions for planet formation are thus determined by the protoplanetary disks, which evolve
