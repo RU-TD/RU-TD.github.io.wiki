@@ -1,3 +1,6 @@
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML">
+</script>
 <style>
 #newspaper-b{font-family:"Lucida Sans Unicode", "Lucida Grande", Sans-Serif;font-size:12px;width:480px;text-align:left;border-collapse:collapse;border:1px solid #69c;margin:20px;}
 #newspaper-b th{font-weight:normal;font-size:14px;color:#039;padding:15px 10px 10px;}
@@ -15,11 +18,13 @@
 	and the emerging trends. Planets are born out of the dust and gas left over whenever a new star forms: the protoplanetary disk. The initial conditions for planet formation are thus determined by the protoplanetary disks, which evolve
 	and disperse as they give birth to planets.
 </p>
+<p>
 <table id="newspaper-b" summary="Overview Table Numerics">
  <thead>
   <tr>
    <th scope="col">Parameter</th>
    <th scope="col">Value</th>
+   <th scope="col">Units</th>
   </tr>
  </thead>
  <tfoot>
@@ -31,21 +36,26 @@
   <tr>
    <td>Code</td>
    <td>PLUTO</td>
+   <td></td>
   </tr>
   <tr>
    <td>Coordinate system</td>
    <td>spherical</td>
+   <td></td>
   </tr>
   <tr>
    <td>Physical range</td>
-   <td>0.033-200; 0-90; 0-1 </td>
+   <td>$0.033$-$200$; $0.001$-$\pi/2$ </td>
+   <td> AU; rad </td>
   </tr>
   <tr>
    <td>Numerical resolution</td>
-   <td>20.4</td>
+   <td>250; 160 </td>
+   <td></td>
   </tr>
  </tbody>
 </table>
+</p>
 <p class="block">
 	<span class="image left">
 		  <img src="images/eso1325d.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
