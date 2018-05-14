@@ -60,8 +60,13 @@ MathJax.Hub.Config({
   </tr>  
   <tr>
    <td>Numerical resolution</td>
-   <td>$412$; $160$ </td>
-   <td>log spaced (l+, l-)</td>
+   <td>$412$</td>
+   <td>log spaced (l+)</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>$160$ </td>
+   <td>log spaced (l-)</td>
   </tr>
  </tbody>
 </table>
