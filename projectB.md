@@ -56,14 +56,15 @@ MathJax.Hub.Config({
   <tr>
    <td>Numerical resolution</td>
    <td>$412$; $160$ </td>
-   <td></td>
+   <td>log spaced (l+, l-)</td>
   </tr>
  </tbody>
 </table>
 </p>
 <p class="block">
 <p>
-<a href="Data/data.0400.dbl.h5">Primordial Disc sctruture</a> 
+<a href="Data/data.0400.dbl.h5">Primordial Disc sctruture</a>
+<a href="Data/pluto.ini">Parameters file for PLUTO</a> 
 </p>
 	<span class="image right">
 		  <img src="images/eso1325d.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
