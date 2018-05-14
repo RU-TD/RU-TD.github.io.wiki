@@ -15,13 +15,6 @@ MathJax.Hub.Config({
 #newspaper-b tbody tr:hover td{color:#339;background:#d0dafd;}
 </style>
 
-<p class="block">
-  <span class="image right">
-    <img src="images/eso1325a.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
-    <small class="text-muted">Credit: ESO/L. Calçada</small>
-  </span>
-</p>
-
 <p>
 <table id="newspaper-b" summary="Overview Table Numerics">
  <thead>
