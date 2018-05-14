@@ -40,8 +40,8 @@ MathJax.Hub.Config({
  <tbody>
   <tr>
    <td>Code</td>
-   <td><a href="http://plutocode.ph.unito.it/">PLUTO</a></td>
-   <td><a href="http://adsabs.harvard.edu/abs/2007ApJS..170..228M">Mignone et al., 2007</a></td>
+   <td><a href="http://plutocode.ph.unito.it/" target="_blank">PLUTO</a></td>
+   <td><a href="http://adsabs.harvard.edu/abs/2007ApJS..170..228M" target="_blank">Mignone et al., 2007</a></td>
   </tr>
   <tr>
    <td>Coordinate system</td>
@@ -73,8 +73,8 @@ MathJax.Hub.Config({
 </p>
 <p class="block">
 <p>
-<a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/data.0400.dbl.h5">Primordial Disc sctruture</a>
-<a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/pluto.ini">Parameters file for PLUTO</a> 
+<a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/data.0400.dbl.h5" target="_blank">Primordial Disc sctruture</a>
+<a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/pluto.ini" target="_blank">Parameters file for PLUTO</a> 
 </p>
 	<span class="image right">
 		  <img src="images/eso1325d.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
