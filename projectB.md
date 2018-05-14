@@ -41,12 +41,12 @@ MathJax.Hub.Config({
   <tr>
    <td>Code</td>
    <td>PLUTO</td>
-   <td></td>
+   <td>Mignone et al., 2007</td>
   </tr>
   <tr>
    <td>Coordinate system</td>
-   <td>spherical ($r - \theta$ plane)</td>
-   <td></td>
+   <td>spherical</td>
+   <td>$r - \theta$ plane</td>
   </tr>
   <tr>
    <td>Physical range</td>
