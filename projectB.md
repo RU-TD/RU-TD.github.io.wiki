@@ -45,8 +45,8 @@ MathJax.Hub.Config({
   </tr>
   <tr>
    <td>Coordinate system</td>
-   <td>spherical</td>
-   <td>$r - \theta$ plane</td>
+   <td>2D spherical</td>
+   <td>$r - \theta$</td>
   </tr>
   <tr>
    <td>Physical range</td>
