@@ -8,7 +8,7 @@ MathJax.Hub.Config({
 </script>
 
 <style>
-#newspaper-b{font-family:"Lucida Sans Unicode", "Lucida Grande", Sans-Serif;font-size:12px;width:480px;text-align:left;border-collapse:collapse;border:1px solid #69c;margin:20px;}
+#newspaper-b{font-family:"Lucida Sans Unicode", "Lucida Grande", Sans-Serif;font-size:12px;width:480px;text-align:center;border-collapse:collapse;border:1px solid #69c;margin:20px;}
 #newspaper-b th{font-weight:normal;font-size:14px;color:#039;padding:15px 10px 10px;}
 #newspaper-b tbody{background:#e8edff;}
 #newspaper-b td{color:#669;border-top:1px dashed #fff;padding:10px;}
