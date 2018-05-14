@@ -45,24 +45,26 @@ MathJax.Hub.Config({
   </tr>
   <tr>
    <td>Coordinate system</td>
-   <td>spherical</td>
+   <td>spherical (r,$\theta$ plane)</td>
    <td></td>
   </tr>
   <tr>
    <td>Physical range</td>
-   <td>$0.033$-$200$; $0.001$-$\pi/2$ </td>
+   <td>$0.33$-$1000$; $0.005$-$\pi/2$ </td>
    <td> AU; rad </td>
   </tr>
   <tr>
    <td>Numerical resolution</td>
-   <td>250; 160 </td>
+   <td>$412$; $160$ </td>
    <td></td>
   </tr>
  </tbody>
 </table>
 </p>
 <p class="block">
+<p>
 <a href="Data/data.0400.dbl.h5">Primordial Disc sctruture</a> 
+</p>
 	<span class="image right">
 		  <img src="images/eso1325d.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
 		  <small class="text-muted">ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel</small>
