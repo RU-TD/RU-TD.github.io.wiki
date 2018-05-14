@@ -40,8 +40,8 @@ MathJax.Hub.Config({
  <tbody>
   <tr>
    <td>Code</td>
-   <td>PLUTO</td>
-   <td>Mignone et al., 2007</td>
+   <td><a href="http://plutocode.ph.unito.it/">PLUTO</a></td>
+   <td><a href="http://adsabs.harvard.edu/abs/2007ApJS..170..228M">Mignone et al., 2007</a></td>
   </tr>
   <tr>
    <td>Coordinate system</td>
