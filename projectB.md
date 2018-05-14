@@ -67,6 +67,16 @@ MathJax.Hub.Config({
    <td>$160$ </td>
    <td>log spaced (l-)</td>
   </tr>
+  <tr>
+   <td>$\log_10{L_\mathrm{X}}$</td>
+   <td>$28.3, 29.3, 29.8, 30.3, 31.3, 31.8$</td>
+   <td>erg/s</td>
+  </tr>
+  <tr>
+   <td>Inner hole radii</td>
+   <td>$0,4.6,14.1,21.2,30.3$</td>
+   <td>au</td>
+  </tr>
  </tbody>
 </table>
 </p>
