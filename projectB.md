@@ -50,9 +50,14 @@ MathJax.Hub.Config({
   </tr>
   <tr>
    <td>Physical range</td>
-   <td>$0.33$-$1000$; $0.005$-$\pi/2$ </td>
-   <td> AU; rad </td>
+   <td>$0.33$-$1000$</td>
+   <td> AU</td>
   </tr>
+  <tr>
+   <td></td>
+   <td>$0.005$-$\pi/2$ </td>
+   <td>rad </td>
+  </tr>  
   <tr>
    <td>Numerical resolution</td>
    <td>$412$; $160$ </td>
