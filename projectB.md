@@ -50,12 +50,12 @@ MathJax.Hub.Config({
   <tr>
    <td>Physical range</td>
    <td>$0.33$-$1000$</td>
-   <td> AU</td>
+   <td>au</td>
   </tr>
   <tr>
    <td></td>
    <td>$0.005$-$\pi/2$ </td>
-   <td>rad </td>
+   <td>rad</td>
   </tr>  
   <tr>
    <td>Numerical resolution</td>
@@ -68,7 +68,7 @@ MathJax.Hub.Config({
    <td>log spaced (l-)</td>
   </tr>
   <tr>
-   <td>$\log_10{L_\mathrm{X}}$</td>
+   <td>$\log_{10}{L_\mathrm{X}}$</td>
    <td>$28.3, 29.3, 29.8, 30.3, 31.3, 31.8$</td>
    <td>erg/s</td>
   </tr>
