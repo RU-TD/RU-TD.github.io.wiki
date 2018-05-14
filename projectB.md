@@ -73,8 +73,8 @@ MathJax.Hub.Config({
 </p>
 <p class="block">
 <p>
-<a href="Data/data.0400.dbl.h5">Primordial Disc sctruture</a>
-<a href="Data/pluto.ini">Parameters file for PLUTO</a> 
+<a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/data.0400.dbl.h5">Primordial Disc sctruture</a>
+<a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/pluto.ini">Parameters file for PLUTO</a> 
 </p>
 	<span class="image right">
 		  <img src="images/eso1325d.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
