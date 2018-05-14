@@ -63,7 +63,7 @@ MathJax.Hub.Config({
 </p>
 <p class="block">
 <a href="Data/data.0400.dbl.h5">Primordial Disc sctruture</a> 
-	<span class="image left">
+	<span class="image right">
 		  <img src="images/eso1325d.jpg" alt="ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel">
 		  <small class="text-muted">ALMA (ESO/NAOJ/NRAO)/Nienke van der Marel</small>
 	 </span>TDs are only now really becoming spatially resolvable thanks to facilities like ALMA and VLT - SPHERE, making their study a timely and urgent task. Only understanding the disk evolution and the planet-disk
