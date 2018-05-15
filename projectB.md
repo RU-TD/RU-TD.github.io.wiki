@@ -70,9 +70,3 @@
  </tbody>
 </table>
 </p>
-
-<p class="block">
-    <ul type="square">
-        <li><a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/pluto.ini" target="_blank">Parameters file for PLUTO</a> </li>
-    </ul>
-</p>
