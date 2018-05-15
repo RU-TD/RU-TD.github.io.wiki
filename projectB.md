@@ -73,7 +73,6 @@
 
 <p class="block">
     <ul type="square">
-        <!--<li><a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/data.0400.dbl.h5" target="_blank">Primordial Disc sctruture</a></li>-->
         <li><a href="https://github.com/RU-TD/RU-TD.github.io/wiki/Data/pluto.ini" target="_blank">Parameters file for PLUTO</a> </li>
     </ul>
 </p>
